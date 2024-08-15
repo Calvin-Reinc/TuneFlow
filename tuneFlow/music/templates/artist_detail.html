@@ -1,0 +1,9 @@
+<h1>{{ artist.name }}</h1>
+<p>{{ artist.bio }}</p>
+<h2>Albums:</h2>
+<ul>
+    {% for album in artist.albums.all %}
+        <li>{{ album.title }}</li>
+    {% endfor %}
+</ul>
+
